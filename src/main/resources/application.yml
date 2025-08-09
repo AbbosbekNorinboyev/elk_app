@@ -1,0 +1,11 @@
+server:
+  port: 2210
+
+spring:
+  application:
+    name: elasticsearch
+
+  elasticsearch:
+    uris: http://localhost:9200
+    username: elastic
+    password: 2210
